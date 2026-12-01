@@ -9,7 +9,7 @@ from game import play_game
 def main():
     again = "yes"
 
-    while again not in "no":
+    while again in "yes":
         play_game()
         again = input("Play again? (yes or no) ").strip().lower()
 
