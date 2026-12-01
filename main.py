@@ -7,7 +7,7 @@ from game import title, player_move
 
 
 def main():
-    print(title())
+    title()
     player_move()
 
 if __name__ == '__main__':
